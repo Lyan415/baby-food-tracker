@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.env
+
+# MacOS
+.DS_Store
+
+# Fonts (Optional: if you don't want to commit the large font file, but usually good to keep for portability if license allows)
+# fonts/ 
+# We will keep fonts/ for now as it makes deployment easier for you.
+
+# IDE
+.vscode/
+.idea/
