@@ -26,4 +26,4 @@ st.markdown("""
 st.info("👈 請點擊左側選單的 **「紀錄與製作」** 開始使用！")
 
 if st.button("開始紀錄"):
-    st.switch_page("pages/1_📝_紀錄與製作.py")
+    st.switch_page("pages/1_record.py")
